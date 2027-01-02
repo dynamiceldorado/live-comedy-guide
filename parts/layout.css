@@ -61,3 +61,11 @@
 @media (max-width:620px){
   .c1 .ev.feat,.c2 .ev.feat,.c3 .ev.feat{grid-column:auto;display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 14px;align-items:start}
 }
+
+/* Dec 2026: neon accent. One neon per screen, small doses. The Guide uses pink #FF2E93.
+   On cream, neon is a fill with dark text, never text color. Never used for genre colors. */
+:root{--neon:#FF2E93;--on-neon:#0c2118}
+.chip.cheap,
+:root[data-theme="dark"] .chip.cheap{background:var(--neon);border-color:var(--neon);color:var(--on-neon);font-weight:700}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chip.cheap{background:var(--neon);border-color:var(--neon);color:var(--on-neon)}}
+.sheet nav.topnav .navlinks a.perf:hover{background:var(--neon);color:var(--on-neon)}
